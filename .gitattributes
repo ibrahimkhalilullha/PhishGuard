@@ -1,0 +1,6 @@
+# Keep LF everywhere: model files, parity data and gradlew must stay byte-identical
+* text=auto eol=lf
+*.bat text eol=crlf
+*.parquet binary
+*.jar binary
+*.png binary

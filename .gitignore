@@ -1,0 +1,27 @@
+# Android / Gradle build output
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# App-signing key: keep it private (back it up somewhere safe)
+android/keystore/
+*.jks
+*.keystore
+
+# Built APKs are published as GitHub Releases, not committed
+release/
+*.apk
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large source dataset (download separately)
+CEAS_08.csv
+data/sms/sms.zip

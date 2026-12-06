@@ -1,0 +1,119 @@
+{
+  "email": {
+    "random_split": {
+      "accuracy": 0.9985,
+      "f1": 0.9986,
+      "precision": 0.9979,
+      "recall": 0.9993,
+      "roc_auc": 0.9998,
+      "tn": 3453,
+      "fp": 9,
+      "fn": 3,
+      "tp": 4363
+    },
+    "temporal_split": {
+      "accuracy": 0.9957,
+      "f1": 0.9956,
+      "precision": 0.9946,
+      "recall": 0.9966,
+      "roc_auc": 0.9997,
+      "tn": 3953,
+      "fp": 21,
+      "fn": 13,
+      "tp": 3841
+    }
+  },
+  "sms": {
+    "random_split": {
+      "accuracy": 0.991,
+      "f1": 0.9658,
+      "precision": 0.986,
+      "recall": 0.9463,
+      "roc_auc": 0.9958,
+      "tn": 964,
+      "fp": 2,
+      "fn": 8,
+      "tp": 141
+    },
+    "bangla_validation": {
+      "accuracy": 0.9914,
+      "f1": 0.9894,
+      "precision": 0.9859,
+      "recall": 0.9929,
+      "roc_auc": 0.9994,
+      "tn": 415,
+      "fp": 4,
+      "fn": 2,
+      "tp": 280
+    },
+    "bangla_test": {
+      "accuracy": 0.9936,
+      "f1": 0.992,
+      "precision": 0.9876,
+      "recall": 0.9964,
+      "roc_auc": 0.9997,
+      "tn": 833,
+      "fp": 7,
+      "fn": 2,
+      "tp": 559
+    },
+    "bangla_test_at_0.6": {
+      "accuracy": 0.9936,
+      "f1": 0.992,
+      "precision": 0.9876,
+      "recall": 0.9964,
+      "roc_auc": 0.9997,
+      "tn": 833,
+      "fp": 7,
+      "fn": 2,
+      "tp": 559
+    },
+    "bangla_test_by_source": {
+      "Banglish": {
+        "accuracy": 0.9917,
+        "f1": 0.9895,
+        "precision": 0.9792,
+        "recall": 1.0,
+        "roc_auc": 0.9998,
+        "tn": 216,
+        "fp": 3,
+        "fn": 0,
+        "tp": 141
+      },
+      "Bengali": {
+        "accuracy": 0.9944,
+        "f1": 0.9929,
+        "precision": 0.9929,
+        "recall": 0.9929,
+        "roc_auc": 0.9992,
+        "tn": 216,
+        "fp": 1,
+        "fn": 1,
+        "tp": 140
+      },
+      "CodeMix": {
+        "accuracy": 0.997,
+        "f1": 0.9964,
+        "precision": 0.9928,
+        "recall": 1.0,
+        "roc_auc": 1.0,
+        "tn": 197,
+        "fp": 1,
+        "fn": 0,
+        "tp": 138
+      },
+      "English": {
+        "accuracy": 0.9914,
+        "f1": 0.9894,
+        "precision": 0.9859,
+        "recall": 0.9929,
+        "roc_auc": 0.9998,
+        "tn": 204,
+        "fp": 2,
+        "fn": 1,
+        "tp": 140
+      }
+    },
+    "training_data": "UCI SMS Spam Collection (5574) + Bangladeshi SMS train (4903) / validation (701, used to pick settings) / test (1401); smish=1, normal+promo=0. Exported model is trained on all of them."
+  }
+}
